@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+.venv/
+.env
+.deepeval/
+.deepeval-cache.json
+.deepeval_telemetry.txt
+eval-ai-report.json
+build/

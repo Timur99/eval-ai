@@ -1,0 +1,21 @@
+[
+  {
+    "id": "listing-found",
+    "input": {"city": "Kazan"},
+    "checks": [
+      {"path": "/tools", "op": "contains", "value": "search"},
+      {"path": "/filters/city", "op": "equals", "value": "Kazan"},
+      {"path": "/listing_ids", "op": "contains", "value": 42}
+    ]
+  },
+  {
+    "id": "no-listing",
+    "input": {"city": "Rzhev"},
+    "expected": {
+      "answer": "No listings found",
+      "tools": ["search"],
+      "filters": {"city": "Rzhev"},
+      "listing_ids": []
+    }
+  }
+]
